@@ -13,7 +13,7 @@
   /* ── Data da aula: vem de window.AULA (index.html, <head>), única fonte. ──
      Depois de AULA.fim (início + fimHoras), <html> ganha .ended: o CSS troca o formulário pelo
      cartão "aula encerrada" (.only-live / .only-ended). Se a página estiver aberta na virada, troca sozinha. */
-  var AULA = window.AULA || { inicio: '2026-11-23T20:00:00-03:00', fimHoras: 3 };
+  var AULA = window.AULA || { inicio: '2026-12-02T20:00:00-03:00', fimHoras: 3 };
   var START = new Date(AULA.inicio).getTime();
   var END = AULA.fim || START + AULA.fimHoras * 36e5;
   var ended = function () { return root.classList.contains('ended'); };

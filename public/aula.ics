@@ -4,10 +4,10 @@ PRODID:-//Escola do Reino//Aula//PT
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
-UID:aula-todos-arrebatamentos-20261110@escoladoreino.com
-DTSTAMP:20261109T120000Z
-DTSTART:20261123T230000Z
-DTEND:20261124T003000Z
+UID:aula-todos-arrebatamentos-20261202@escoladoreino.com
+DTSTAMP:20261127T200000Z
+DTSTART:20261202T230000Z
+DTEND:20261203T003000Z
 SUMMARY:Aula ao vivo: Todos os arrebatamentos da Bíblia
 DESCRIPTION:Aula gratuita com o Pr. Eduardo Reis\, ao vivo no YouTube. O link da live é enviado no grupo do WhatsApp.
 LOCATION:YouTube ao vivo

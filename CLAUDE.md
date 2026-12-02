@@ -6,7 +6,7 @@ code, comments and commits stay in English.
 ## What this is
 
 Capture page for the free live class **"Todos os arrebatamentos da Bíblia"** (Pr. Eduardo Reis,
-Mon 2026-11-23 20:00 BRT, live on YouTube) of the Escola do Reino. Cloned from the previous class page
+Wed 2026-12-02 20:00 BRT, live on YouTube) of the Escola do Reino. Cloned from the previous class page
 (github.com/edunascimentt/evento-escoladoreino, escatologia.escoladoreino.com): same backend, same pixel.
 
 - Live: https://arrebatamentos.escoladoreino.com (workers.dev URL disabled: `workers_dev: false`)
@@ -42,7 +42,7 @@ Mon 2026-11-23 20:00 BRT, live on YouTube) of the Escola do Reino. Cloned from t
 - **Class date/time:** single constant `window.AULA = { inicio, fimHoras }` in the `<head>` of
   `public/index.html` (drives both countdowns and the "aula encerrada" state: `fimHoras` after the start,
   `<html>` gets `.ended`, which hides `.only-live` and shows `.only-ended`: the form becomes a card
-  pointing to https://escoladoreino.com/planos). Visible texts also mention it "23 de novembro", "Seg · 23/11 · 20h", "Segunda", ticker, sticky bar),
+  pointing to https://escoladoreino.com/planos). Visible texts also mention it "2 de dezembro", "Qua · 02/12 · 20h", "Quarta", ticker, sticky bar),
   `public/grupo.html` (recap list, Google Calendar link), `public/aula.ics` and `AULA_NOME` in `wrangler.jsonc`.
 
 ## Data (important)
@@ -58,7 +58,7 @@ Mon 2026-11-23 20:00 BRT, live on YouTube) of the Escola do Reino. Cloned from t
 ## Secrets (Cloudflare → Worker → Settings → Variables and Secrets; never in the repo)
 
 - `ADMIN_PASSWORD` — CSV export password.
-- `META_CAPI_TOKEN` — optional, not set: Meta Conversions API token (pixel 1818933942616750, "Pixel Eduardo Reis").
+- `META_CAPI_TOKEN` — set 2026-12-01: Meta Conversions API token (pixel 1818933942616750, "Pixel Eduardo Reis").
 - Local dev: copy them into `.dev.vars` (gitignored).
 
 ## Rules

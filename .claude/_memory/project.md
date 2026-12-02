@@ -9,4 +9,4 @@
 - AULA_SLUG aula-todos-arrebatamentos. WhatsApp group exists (link given by owner 2026-11-06, set in WHATSAPP_GROUP_URL): /grupo = group button via /entrar + secondary calendar buttons.
 - Topic cards copy (Enoque, Elias, Filipe, Paulo, Igreja, duas testemunhas) is a draft by Claude; confirm with the team.
 - 2026-11-06: Repo github.com/edunascimentt/evento-escoladoreino-arrebatamentos (public). Workers Builds connected
-  (branch main, `npx wrangler deploy`). ADMIN_PASSWORD secret = same as the previous class. META_CAPI_TOKEN not set (optional; owner doesn't have one).
+  (branch main, `npx wrangler deploy`). ADMIN_PASSWORD secret = same as the previous class. META_CAPI_TOKEN set 2026-12-01 (Conversions API on).

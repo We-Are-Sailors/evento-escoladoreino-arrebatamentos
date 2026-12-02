@@ -1,6 +1,6 @@
 # Evento Escola do Reino — aula "Todos os arrebatamentos da Bíblia"
 
-Sign-up page for the free live class with Pr. Eduardo Reis (Mon 2026-11-23 20:00 BRT, live on YouTube).
+Sign-up page for the free live class with Pr. Eduardo Reis (Wed 2026-12-02 20:00 BRT, live on YouTube).
 Flow: `/` (event page + stepped form) → `/grupo` (WhatsApp group button via `/entrar`, plus save-to-calendar buttons).
 Group link: `WHATSAPP_GROUP_URL` in `wrangler.jsonc`.
 
@@ -11,11 +11,11 @@ Group link: `WHATSAPP_GROUP_URL` in `wrangler.jsonc`.
   `landing_path=/aula-todos-arrebatamentos`) + an `aula_inscricao` event. They show up in escoladoreino.com/admin → Leads. This project never alters tables.
 - Same person (WhatsApp or e-mail) already in `leads` is updated, never duplicated.
 - CSV of this class only: `/admin/inscritos.csv` (HTTP Basic, any user, password = secret `ADMIN_PASSWORD`).
-- Meta Pixel 1818933942616750 (same as the site and the previous class) + Conversions API (optional secret `META_CAPI_TOKEN`, not set).
+- Meta Pixel 1818933942616750 (same as the site and the previous class) + Conversions API (secret `META_CAPI_TOKEN`, set 2026-12-01).
 
 ## Calendar
 
-`public/aula.ics` and the Google Calendar link in `public/grupo.html` carry the class date (2026-11-23 23:00 UTC).
+`public/aula.ics` and the Google Calendar link in `public/grupo.html` carry the class date (2026-12-02 23:00 UTC).
 
 ## Local
 
